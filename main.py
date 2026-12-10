@@ -11,6 +11,7 @@ of 2027, and why.
 
 import os
 
+# The entry bets on humans because picking what to build is a judgment call, not a coding race.
 SENTENCE = (
     "Humans will ship better everyday apps by the end of 2027, because "
     "taste is the bottleneck: agents can build anything, but only people "
